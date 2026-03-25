@@ -1,0 +1,24 @@
+{
+  "name": "Mir With Real Plus",
+  "short_name": "MWR+",
+  "description": "پاکستان کا منفرد آواز پلیٹ فارم - اپنی رائے دنیا تک پہنچائیں!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+"theme_color":"#E63946"
+  "orientation": "portrait-primary",
+  "lang": "ur-PK",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDIwMCA4MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDQwQzEwIDM0LjgyNDE1IDE0LjgyNDE1IDMwIDIwIDMwTDQwIDMwQzQ1LjE3NTg1IDIzLjgyNDE1IDUwIDE4IDE1MCAxOEMxNTUuMTc1OCA0LjgyNDE1IDE2MCAwIDE2MCAwQzE2MCAwIDE2MCAwIDE2MCAwWiIgZmlsbD0iI2Y0Y2MxNSIvPgo8L3N2Zz4K",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDIwMCA4MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDQwQzEwIDM0LjgyNDE1IDE0LjgyNDE1IDMwIDIwIDMwTDQwIDMwQzQ1LjE3NTg1IDIzLjgyNDE1IDUwIDE4IDE1MCAxOEMxNTUuMTc1OCA0LjgyNDE1IDE2MCAwIDE2MCAwQzE2MCAwIDE2MCAwIDE2MCAwWiIgZmlsbD0iI2Y0Y2MxNSIvPgo8L3N2Zz4K",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

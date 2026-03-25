@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="logo.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#E63946">
+  <title>Home - Mir With Real Plus</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Jameel+Noori+Nastaleeq&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar" dir="auto">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <svg class="nav-logo-svg" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="20" y="50" font-size="32" font-weight="bold" font-family="'Jameel Noori Nastaleeq', serif" fill="url(#logoGrad)" text-anchor="start">MWR+</text>
+        </svg>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="home.html" class="nav-link active">Home</a></li>
+        <li><a href="features.html" class="nav-link">Features</a></li>
+        <li><a href="launch.html" class="nav-link">Launch</a></li>
+        <li><a href="stories.html" class="nav-link">Stories</a></li>
+        <li><a href="join.html" class="nav-link">Join</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero" dir="auto">
+    <canvas id="particles"></canvas>
+    <div class="dark-light-toggle">
+      <input type="checkbox" id="theme-toggle">
+      <label for="theme-toggle" class="toggle-label">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+      </label>
+    </div>
+    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Podcast Studio" class="hero-bg">
+    <div class="logo-container">
+      <svg class="logo" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#d4af37"/>
+            <stop offset="50%" style="stop-color:#facc15"/>
+            <stop offset="100%" style="stop-color:#d4af37"/>
+          </linearGradient>
+        </defs>
+        <text x="20" y="50" font-size="48" font-weight="bold" font-family="'Jameel Noori Nastaleeq', serif" fill="url(#logoGrad)" text-anchor="start">MWR</text>
+        <circle cx="140" cy="35" r="18" fill="#1e40af" stroke="#d4af37" stroke-width="3"/>
+        <text x="133" y="40" font-size="22" font-weight="bold" fill="#facc15" text-anchor="middle">+</text>
+      </svg>
+    </div>
+    <h1 class="brand-name">Mir With Real Plus</h1>
+    <a href="https://wa.me/03146810782" target="_blank" class="whatsapp-btn">
+      Chat on WhatsApp
+      <span class="ripple"></span>
+    </a>
+    <div class="hero-text">
+      <p>ہم لا رہے ہیں پاکستان کا ایک ایسا منفرد پلیٹ فارم جو ہر پاکستانی کو بولنے کا حق دیتا ہے۔ اپنی آواز، رائے، کہانیاں دنیا تک پہنچائیں!</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

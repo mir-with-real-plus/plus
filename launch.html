@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1e40af">
+  <title>Launch - Mir With Real Plus</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Jameel+Noori+Nastaleeq&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar" dir="auto">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <svg class="nav-logo-svg" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="20" y="50" font-size="32" font-weight="bold" font-family="'Jameel Noori Nastaleeq', serif" fill="url(#logoGrad)" text-anchor="start">MWR+</text>
+        </svg>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="home.html" class="nav-link">Home</a></li>
+        <li><a href="features.html" class="nav-link">Features</a></li>
+        <li><a href="launch.html" class="nav-link active">Launch</a></li>
+        <li><a href="stories.html" class="nav-link">Stories</a></li>
+        <li><a href="join.html" class="nav-link">Join</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <section class="launch-section">
+    <div class="container">
+      <div class="launch-hero">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Launch Event" class="launch-img">
+        <div class="launch-badge">
+          <h1>OFFICIAL LAUNCH</h1>
+          <div class="launch-date">
+            <span class="date-big">1st April 2024</span>
+            <span>باضابطہ افتتاح</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="launch-countdown">
+        <h2>Launch تک باقی وقت</h2>
+        <div class="countdown-timer">
+          <div class="countdown-item">
+            <span class="countdown-digit" id="days">00</span>
+            <span>دن</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-digit" id="hours">00</span>
+            <span>گھنٹے</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-digit" id="minutes">00</span>
+            <span>منٹ</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-digit" id="seconds">00</span>
+            <span>سیکنڈز</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="launch-info">
+        <h2>تیاری مکمل!</h2>
+        <p>پاکستان کا سب سے بڑا آواز پلیٹ فارم Mir With Real Plus 1 اپریل 2024 کو لانچ ہوگا۔ ہر پاکستانی کی آواز کے لیے تیار!</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    // Launch countdown
+    function updateLaunchCountdown() {
+      const launchDate = new Date('2024-04-01T00:00:00').getTime();
+      const now = new Date().getTime();
+      const distance = launchDate - now;
+      
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+      
+      document.getElementById('days').textContent = days.toString().padStart(2, '0');
+      document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+      document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+      document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+    }
+    setInterval(updateLaunchCountdown, 1000);
+  </script>
+</body>
+</html>
